@@ -34,3 +34,6 @@ spankbang.com##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid
 spankbang.com##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid-cols-2.\!grid-cols-2.two-col > div:nth-child(21)
 spankbang.com###content > div.mt-4
 spankbang.com##div[data-testid="footer-page-description"]
+spankbang.com##div[data-testid="seo-text"]
+spankbang.com##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div.mb-6
+spankbang.com##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div:nth-child(13)
