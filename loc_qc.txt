@@ -1,39 +1,34 @@
-yanhh3d.*###anime-trending
-yanhh3d.*##div.share-buttons.share-buttons-home
-yanhh3d.*##.notice-panel-wrap
-yanhh3d.*##.player-controls > .block-prev.pc-control.pc-item
-yanhh3d.*##.sever-error
-yanhh3d.*###schedule-block
-yanhh3d.*###catfish-ads
-yanhh3d.*##section.block_area.block_area_category
-hh3dhay.*###anime-trending
-hh3dhay.*##div.share-buttons.share-buttons-home
-hh3dhay.*###catfish-ads
-hh3dhay.*##.notice-panel-wrap
-hh3dhay.*##.player-controls > .block-prev.pc-control.pc-item
-hh3dhay.*##.sever-error
-hh3dhay.*###schedule-block
-hh3dhay.*##section.block_area.block_area_category
-hh3dhay.*##div.anisc-detail > div:nth-child(12)
-www.xvideos.com##.terms
-www.xvideos.com##.botLinks
-xvideos.com##div.remove-ads
-xvideos.com###ad-footer
-spankbang.com##.gap-4.flex-col.flex.mt-6
-spankbang.com##div.gap-4.flex-col.flex:nth-of-type(11)
-spankbang.com###home > .mb-6
-spankbang.com##div.my-6:nth-of-type(13)
-spankbang.com##.justify-between.flex.mb-4
-spankbang.com##.min-h-25.relative.my-6
-spankbang.com##nav.flex.flex-row.flex-wrap.items-center.justify-center.gap-4.text-link-secondary
-spankbang.com##nav.xl\:flex-end.flex.flex-row.flex-wrap.justify-center.gap-4.pb-4.text-center.xl\:flex-row.xl\:justify-end
-spankbang.com##div[data-testid="trending-live-models-wrapper"]
-spankbang.com##div.js-native-ad
-spankbang.com##div.ad-wrapper.my-4.mx-auto.relative
-spankbang.com##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid-cols-2.two-col.\!grid-cols-2 > div:nth-child(8)
-spankbang.com##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid-cols-2.\!grid-cols-2.two-col > div:nth-child(21)
-spankbang.com###content > div.mt-4
-spankbang.com##div[data-testid="footer-page-description"]
-spankbang.com##div[data-testid="seo-text"]
-spankbang.com##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div.mb-6
-spankbang.com##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div:nth-child(13)
+! My filters - Ads
+! Title loc_qc.txt
+
+###anime-trending
+##div.share-buttons.share-buttons-home
+##.notice-panel-wrap
+##.player-controls > .block-prev.pc-control.pc-item
+##.sever-error
+###schedule-block
+###catfish-ads
+##section.block_area.block_area_category
+##div.anisc-detail > div:nth-child(12)
+##.terms
+##.botLinks
+##div.remove-ads
+###ad-footer
+##.gap-4.flex-col.flex.mt-6
+##div.gap-4.flex-col.flex:nth-of-type(11)
+###home > .mb-6
+##div.my-6:nth-of-type(13)
+##.justify-between.flex.mb-4
+##.min-h-25.relative.my-6
+##nav.flex.flex-row.flex-wrap.items-center.justify-center.gap-4.text-link-secondary
+##nav.xl\:flex-end.flex.flex-row.flex-wrap.justify-center.gap-4.pb-4.text-center.xl\:flex-row.xl\:justify-end
+##div[data-testid="trending-live-models-wrapper"]
+##div.js-native-ad
+##div.ad-wrapper.my-4.mx-auto.relative
+##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid-cols-2.two-col.\!grid-cols-2 > div:nth-child(8)
+##div.js-media-list.grid.h-fit.grid-flow-dense.gap-x-2.gap-y-4.grid-cols-2.\!grid-cols-2.two-col > div:nth-child(21)
+###content > div.mt-4
+##div[data-testid="footer-page-description"]
+##div[data-testid="seo-text"]
+##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div.mb-6
+##div.responsive-page.mx-auto.px-4.sm\:px-6.xl\:px-10 > div:nth-child(13)
