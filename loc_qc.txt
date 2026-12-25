@@ -22,6 +22,7 @@
 ##.min-h-25.relative.my-6
 ##nav.flex.flex-row.flex-wrap.items-center.justify-center.gap-4.text-link-secondary
 ##nav.xl\:flex-end.flex.flex-row.flex-wrap.justify-center.gap-4.pb-4.text-center.xl\:flex-row.xl\:justify-end
+##.xl\:justify-end.xl\:flex-row.text-center.pb-4.gap-4.justify-center.flex-wrap.flex-row.flex.xl\:flex-end
 ##div[data-testid="trending-live-models-wrapper"]
 ##div.js-native-ad
 ##div.ad-wrapper.my-4.mx-auto.relative
